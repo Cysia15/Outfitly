@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Outfitly.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Outfitly"
+    Title="Outfitly"
+    Shell.TabBarBackgroundColor="#121214"
+    Shell.TabBarForegroundColor="#F2F2F4">
+    <TabBar>
+
+        <ShellContent
+        Title="Home"
+            Icon="home.png"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+        <ShellContent
+            Title="Szafa"
+            Icon="hanger.png"
+            ContentTemplate="{DataTemplate local:szafa}"
+            Route="szafa" />
+        <ShellContent
+            Title="Dodaj"
+            Icon="plus.png"
+            ContentTemplate="{DataTemplate local:add}"
+            Route="add" />
+        <ShellContent
+            Title="Feed"
+            Icon="feed.png"
+            ContentTemplate="{DataTemplate local:feed}"
+            Route="feed" />
+        <ShellContent
+            Title="Ustawienia"
+            Icon="settings.png"
+            ContentTemplate="{DataTemplate local:ustawienia}"
+            Route="ustawienia" />
+    </TabBar>
+
+</Shell>

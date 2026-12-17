@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Outfitly.add"
+             Shell.NavBarIsVisible="False">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style x:Name="label" TargetType="Label">
+                <Setter Property="TextColor" Value="#F2F2F4" ></Setter>
+            </Style>
+            <Style x:Name="obramowania"  TargetType="Border">
+                <Setter Property="BackgroundColor" Value="#34343B"></Setter>
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <VerticalStackLayout Background="#121214">
+        <Border StrokeDashArray="1" StrokeShape="12">
+            <VerticalStackLayout HorizontalOptions="Center" >
+
+                <ImageButton Source="plus.png"></ImageButton>
+                <Label Text="Dodaj zdjęcie"></Label>
+            </VerticalStackLayout>
+        </Border>
+        <VerticalStackLayout>
+            <Label Text="Nazwa"></Label>
+            <Border StrokeShape="12">
+                
+            <Entry  Placeholder="Np. Biała koszulka"></Entry>
+            </Border>
+
+            <Label Text="Kategoria" RadioButtonGroup.GroupName="Kategoria"
+                       RadioButtonGroup.SelectedValue="{Binding Kategoria}"></Label>
+            <HorizontalStackLayout>
+               
+
+                <Border StrokeShape="16">
+                    
+                    <RadioButton  Content="Góra" GroupName="Kategoria" Value="Gora"></RadioButton>
+                </Border>
+                <Border StrokeShape="16">
+
+                    <RadioButton Content="Dół" GroupName="Kategoria" Value="dol"></RadioButton>
+                </Border>
+                <Border StrokeShape="16">
+
+                    <RadioButton Content="Buty" GroupName="Kategoria" Value="Buty"></RadioButton>
+                </Border>
+                <Border StrokeShape="16">
+
+                    <RadioButton Content="Dodatki" GroupName="Kategoria" Value="Dodatki"></RadioButton>
+                </Border>
+               
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>

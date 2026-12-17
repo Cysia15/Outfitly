@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Outfitly.MainPage"
+             Shell.NavBarIsVisible="False">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style x:Name="label" TargetType="Label">
+                <Setter Property="TextColor" Value="#F2F2F4" ></Setter>
+            </Style>
+            <Style x:Name="obramowania"  TargetType="Border">
+                <Setter Property="BackgroundColor" Value="#34343B"></Setter>
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+
+
+        <VerticalStackLayout Grid.Row="0" x:Name="HomePageMaui" Background="#121214">
+            <Label Text="{Binding Przywitanie}"></Label>
+            <VerticalStackLayout Spacing="10">
+                <HorizontalStackLayout HorizontalOptions="Center" Spacing="10">
+                    <!--Slawa border-->
+                    <Border WidthRequest="90" HeightRequest="45" Stroke="Gray" StrokeShape="12">
+                        <VerticalStackLayout HorizontalOptions="Center">
+                            <Label FontAttributes="Bold" Text="{Binding LiczbaSlawy}"></Label>
+                            <Label Text="Sława"></Label>
+                        </VerticalStackLayout>
+                    </Border>
+                    <!---->
+                    <!--Ubrania border-->
+                    <Border WidthRequest="90" HeightRequest="45" Stroke="Gray" StrokeShape="12">
+                        <VerticalStackLayout HorizontalOptions="Center">
+                            <Label FontAttributes="Bold" Text="{Binding LiczbaUbran}"></Label>
+                            <Label Text="Ubrania"></Label>
+                        </VerticalStackLayout>
+                    </Border>
+                    <!---->
+
+                    <!--outfity border-->
+
+                    <Border WidthRequest="90" HeightRequest="45" Stroke="Gray" StrokeShape="12">
+                        <VerticalStackLayout HorizontalOptions="Center">
+                            <Label FontAttributes="Bold" Text="{Binding LiczbaOutfitow}"></Label>
+                            <Label Text="Outfity"></Label>
+                        </VerticalStackLayout>
+                    </Border>
+                    <!---->
+                </HorizontalStackLayout>
+                <VerticalStackLayout>
+
+                    <!--Border outfit dnia-->
+                    <Border WidthRequest="290" HeightRequest="200" Stroke="Gray" StrokeShape="12">
+                        <VerticalStackLayout Spacing="5">
+
+                            <Label Text="Outfit dnia" FontAttributes="Bold"></Label>
+                            <HorizontalStackLayout Spacing="5" HorizontalOptions="Center">
+                                <Border StrokeShape="12" HeightRequest="120" WidthRequest="80"  BackgroundColor="#2E2752">
+                                    <Image Source="tee.png"></Image>
+                                </Border>
+                                <Border StrokeShape="12" HeightRequest="120" WidthRequest="80"  BackgroundColor="#4A2E22">
+                                    <Image Source="tee.png"></Image>
+                                </Border>
+                                <Border StrokeShape="12" HeightRequest="120" WidthRequest="80"  BackgroundColor="#1F3D31">
+                                    <Image Source="tee.png"></Image>
+                                </Border>
+                            </HorizontalStackLayout>
+                            <HorizontalStackLayout Spacing="150">
+
+                                <Label Text="{Binding opisoutfitudnia}"></Label>
+                                <HorizontalStackLayout>
+
+                                    <ImageButton x:Name="likehomepage" Clicked="likehomepage_Clicked" Source="heart.png"></ImageButton>
+                                    <Label Text="{Binding ilelikowoutfitdnia}"></Label>
+                                </HorizontalStackLayout>
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+
+                    </Border>
+                    <!---->
+                    <!--ostatnio dodane-->
+                </VerticalStackLayout>
+                <VerticalStackLayout>
+                    <Label Margin="60,0,0,0" Text="Ostatnio dodane"></Label>
+                    <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                        <VerticalStackLayout >
+                            <Border StrokeShape="12" Background="#4A3D14">
+                                <Image HeightRequest="60" WidthRequest="60" Source="tee.png"></Image>
+                            </Border>
+                            <Label Text="{Binding ostatniododanejeden}"></Label>
+                        </VerticalStackLayout>
+                        <VerticalStackLayout>
+                            <Border StrokeShape="12"  Background="#22334F">
+                                <Image HeightRequest="60" WidthRequest="60" Source="tee.png"></Image>
+
+                            </Border>
+                            <Label Text="{Binding ostatniododanedwa}"></Label>
+                        </VerticalStackLayout>
+                        <VerticalStackLayout>
+                            <Border StrokeShape="12"  Background="#4A2236">
+                                <Image HeightRequest="60" WidthRequest="60" Source="tee.png"></Image>
+
+                            </Border>
+                            <Label Text="{Binding ostatniododanetrzy}"></Label>
+                        </VerticalStackLayout>
+                    </HorizontalStackLayout>
+                    <!---->
+
+
+
+
+                    <!--pasek-->
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+   
+    </Grid>
+</ContentPage>
